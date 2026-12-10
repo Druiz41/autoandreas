@@ -14,7 +14,7 @@
       "nombre": "Juego Base + SA-MP + Essentials",
       "peso_gb": 1.45,
       "peso_mb": 1485,
-      "url": "https://download1652.mediafire.com/giyur8ltddkgKh5RrFuqxKuRbpkR1kD-EeCOtDTPfR8qt5WWtuPJ5__AvzVkgDSF8zUAcOtGnRnxm7xeUuYLC2c6AMN49LeG1IlY25g5NACHXsZ7c4oIoGZ4Go1wgRCUhxRnOuaoDOvOSq0fIldnZoC027YhTJGtbkLJqv-bkaKolt0c/smq5nmd9631p01b/GTASA.7z"
+      "url": "https://github.com/Druiz41/autoandreas/releases/download/gtasa/GTASA.7z"
     },
     "grafica": {
       "nombre": "Mejora Gráfica",
