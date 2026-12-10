@@ -15,8 +15,8 @@
       "peso_gb": 2.56,
       "peso_mb": 2623,
       "url": [
-        "https://github.com/Druiz41/autoandreas/releases/download/gtasa/RoSa.7z.001",
-        "https://github.com/Druiz41/autoandreas/releases/download/gtasa/RoSa.7z.002",
+        "https://github.com/Druiz41/autoandreas/releases/download/gtasa/GTASA.7z.001",
+        "https://github.com/Druiz41/autoandreas/releases/download/gtasa/GTASA.7z.002",
       ],
     },
     "grafica": {
