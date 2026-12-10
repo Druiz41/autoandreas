@@ -20,7 +20,7 @@
       "nombre": "Mejora Gráfica",
       "peso_gb": 0.85,
       "peso_mb": 870,
-      "url": "https://github.com/tu-usuario/tu-repo/releases/download/v1.0.0/mejora_grafica.7z",
+      "url": "https://github.com/Druiz41/autoandreas/releases/download/gtasa_texture/mejora_graficas.7z",
       "carpeta_modloader": "MejoraGrafica"
     },
     "texturas": {
