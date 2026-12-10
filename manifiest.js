@@ -12,9 +12,12 @@
   "descargas": {
     "base": {
       "nombre": "Juego Base + SA-MP + Essentials",
-      "peso_gb": 0.55,
-      "peso_mb": 555,
-      "url": "https://github.com/Druiz41/autoandreas/releases/download/gtasa/GTASA.7z"
+      "peso_gb": 2.56,
+      "peso_mb": 2623,
+      "url": [
+        "https://github.com/Druiz41/autoandreas/releases/download/gtasa/RoSa.7z.001",
+        "https://github.com/Druiz41/autoandreas/releases/download/gtasa/RoSa.7z.002",
+      ],
     },
     "grafica": {
       "nombre": "Mejora Gráfica",
